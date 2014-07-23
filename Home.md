@@ -22,7 +22,7 @@ R CRAN: [http://cran.r-project.org/web/packages/HIBAG/index.html](http://cran.r-
 
 ## Examples
 
-[R Examples](https://github.com/zhengxwen/HIBAG/wiki/Examples#examples)
+[R Examples](https://github.com/zhengxwen/HIBAG/wiki/Examples#Examples)
 
 
 ## Resources
