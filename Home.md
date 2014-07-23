@@ -20,6 +20,11 @@ HIBAG is a state of the art software package for imputing HLA types using SNP da
 R CRAN: [http://cran.r-project.org/web/packages/HIBAG/index.html](http://cran.r-project.org/web/packages/HIBAG/index.html)
 
 
+## Examples
+
+[R Examples](https://github.com/zhengxwen/HIBAG/wiki/Examples#examples)
+
+
 ## Resources
 
 * Allele Frequency Net Database (AFND): [http://www.allelefrequencies.net](http://www.allelefrequencies.net)
