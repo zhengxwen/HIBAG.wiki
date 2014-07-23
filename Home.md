@@ -7,7 +7,7 @@ HIBAG is a state of the art software package for imputing HLA types using SNP da
 
 ## Website
 
-[Websize](http://www.biostat.washington.edu/~bsweir/HIBAG/)
+[http://www.biostat.washington.edu/~bsweir/HIBAG/](http://www.biostat.washington.edu/~bsweir/HIBAG/)
 
 
 ## Features
