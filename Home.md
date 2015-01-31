@@ -5,7 +5,9 @@ HIBAG – HLA Genotype Imputation with Attribute Bagging
 
 HIBAG is a state of the art software package for imputing HLA types using SNP data, and it uses the R statistical programming language. HIBAG is highly accurate, computationally tractable, and can be used by researchers with published parameter estimates (provided for subjects of European, Asian, Hispanic and African ancestries) instead of requiring access to large training sample datasets. It combines the concepts of attribute bagging, an ensemble classifier method, with haplotype inference for SNPs and HLA types. Attribute bagging is a technique which improves the accuracy and stability of classifier ensembles deduced using bootstrap aggregating and random variable selection.
 
-## Website
+## Pre-fit Model Download:
+
+The website (Prof. Bruce S. Weir):
 
 [http://www.biostat.washington.edu/~bsweir/HIBAG/](http://www.biostat.washington.edu/~bsweir/HIBAG/)
 
@@ -21,7 +23,9 @@ HIBAG is a state of the art software package for imputing HLA types using SNP da
 
 ## Download HIBAG
 
-R CRAN: [http://cran.r-project.org/web/packages/HIBAG/index.html](http://cran.r-project.org/web/packages/HIBAG/index.html)
+github: [https://github.com/zhengxwen/HIBAG](https://github.com/zhengxwen/HIBAG)
+
+R Bioconductor: [http://www.bioconductor.org/packages/devel/bioc/html/HIBAG.html](http://www.bioconductor.org/packages/devel/bioc/html/HIBAG.html)
 
 
 ## Examples
